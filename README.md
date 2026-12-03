@@ -8,10 +8,8 @@ instruksi (`README.md`) dan file `main.py` tempat kamu menulis kode.
 
 | Soal | Judul | Konsep utama |
 | --- | --- | --- |
-| 1 | [Even, Odd, atau Zero](soal_1_even_odd_zero/README.md) | `if-elif-else`, operator perbandingan |
-| 2 | [Rata-rata Sampai Angka 0](soal_2_average_until_zero/README.md) | `while`, kondisi berhenti, `break` |
-| 3 | [Bilangan Terbesar dari Tiga Angka](soal_3_largest_of_three/README.md) | `if-elif-else`, logical operator, nested `if` |
-| 4 | [Jumlah Bilangan Prima dalam Range](soal_4_sum_of_primes/README.md) | `for` + `range`, nested loop, `break`, `else` pada loop |
+| 1 | [Rata-rata Sampai Angka 0](soal_2_average_until_zero/README.md) | `while`, kondisi berhenti, `break` |
+| 2 | [Jumlah Bilangan Prima dalam Range](soal_4_sum_of_primes/README.md) | `for` + `range`, nested loop, `break`, `else` pada loop |
 
 ## Persiapan
 

@@ -17,8 +17,8 @@ Kebutuhan: Python 3.9 atau lebih baru dan Git.
 
 ```bash
 # 1. Fork repo ini di GitHub, lalu clone fork milikmu
-git clone https://github.com/<username-kamu>/python-conditional-loop-practice.git
-cd python-conditional-loop-practice
+git clone https://github.com/nadifwahdi/day-3-conditional-and-looping.git
+cd day-3-conditional-and-looping
 
 # 2. (Opsional tapi disarankan) buat virtual environment
 python -m venv .venv

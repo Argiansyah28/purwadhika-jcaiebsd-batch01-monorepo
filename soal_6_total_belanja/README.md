@@ -73,13 +73,13 @@ kembalikan program ke versi yang hanya mencetak total sebelum menjalankan test.
 Jalankan programmu, lalu ketik nama barang satu per satu:
 
 ```bash
-python soal_5_total_belanja/main.py
+python soal_6_total_belanja/main.py
 ```
 
 Jalankan test untuk mengecek jawabanmu:
 
 ```bash
-python -m pytest tests/test_soal_5_total_belanja.py -v
+python -m pytest tests/test_soal_6.py -v
 ```
 
 Semua test berstatus `PASSED` berarti soal ini selesai.
@@ -87,7 +87,7 @@ Semua test berstatus `PASSED` berarti soal ini selesai.
 ## Commit
 
 ```bash
-git add soal_5_total_belanja/main.py
-git commit -m "Selesaikan soal 5: total belanja"
+git add soal_6_total_belanja/main.py
+git commit -m "Selesaikan soal 6: total belanja"
 git push origin main
 ```

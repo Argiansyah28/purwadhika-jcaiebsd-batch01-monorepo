@@ -63,13 +63,13 @@ Contoh: `"b a"` jika diurutkan menjadi `" ab"` (spasi, `a`, `b`).
 Jalankan programmu, lalu ketik satu baris teks dan tekan Enter:
 
 ```bash
-python soal_4_median_of_string/main.py
+python soal_5_median_of_string/main.py
 ```
 
 Jalankan test untuk mengecek jawabanmu:
 
 ```bash
-python -m pytest tests/test_soal_4_median_of_string.py -v
+python -m pytest tests/test_soal_5.py -v
 ```
 
 Semua test berstatus `PASSED` berarti soal ini selesai.
@@ -77,7 +77,7 @@ Semua test berstatus `PASSED` berarti soal ini selesai.
 ## Commit
 
 ```bash
-git add soal_4_median_of_string/main.py
-git commit -m "Selesaikan soal 4: median of string"
+git add soal_5_median_of_string/main.py
+git commit -m "Selesaikan soal 5: median of string"
 git push origin main
 ```

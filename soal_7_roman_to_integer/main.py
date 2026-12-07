@@ -12,12 +12,23 @@ ROMAN_VALUES = {
     "M": 1000,
 }
 
+teks = input("")
 
 def roman_to_int(s):
-    """
-    s      : string angka Romawi yang valid (nilai 1 sampai 3999)
-    return : bilangan bulat (int)
-    """
-    # TODO: gunakan ROMAN_VALUES di atas.
-    #       Jangan membuat kamus baru atau menyalinnya di dalam fungsi ini.
-    pass
+    jumlah_huruf = len(s)
+    result = 0
+    for index in range(jumlah_huruf):
+        char = s[index]
+        value = ROMAN_VALUES[char]
+
+        if index + 1 < jumlah_huruf:
+            next_char = s[index + 1]
+            next_value = ROMAN_VALUES[next_char]        
+
+        if value < next_value:
+            result -= value
+        else:
+            result += value
+
+    return result
+print(roman_to_int(teks))

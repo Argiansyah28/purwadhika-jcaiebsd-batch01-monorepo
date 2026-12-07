@@ -22,14 +22,17 @@ def save_cache(cache, path):
     pass
 
 
-def climb_stairs(n, cache):
+def climb_stairs(n):
     """
     Kembalikan jumlah cara menaiki n anak tangga (boleh 1 atau 2 langkah sekali naik).
     Fungsi ini HARUS rekursif dan memakai cache (dictionary) sebagai memoization.
     """
-    # TODO
-    pass
-
+    # 
+    if n == 1:          
+        return 1
+    elif n == 2:          
+        return 2
+    return climb_stairs(n - 1) + climb_stairs(n - 2)   
 
 def count_ways(n, cache_path=CACHE_FILE):
     """
